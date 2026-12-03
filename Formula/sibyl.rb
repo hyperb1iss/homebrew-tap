@@ -6,10 +6,10 @@ class Sibyl < Formula
 
   desc "Persistent memory and task coordination for AI coding agents"
   homepage "https://github.com/hyperb1iss/sibyl"
-  url "https://files.pythonhosted.org/packages/7d/ff/0bb9ce4b49af76072beff15faaa3234162b27d19550f7ecaa55eeba9c75d/sibyl_dev-1.5.2.tar.gz"
-  sha256 "02eb5ce4d81cb3e0333425f7cacedfdcbe6554e7b84856535e177f68b6181533"
+  url "https://files.pythonhosted.org/packages/d4/24/a62eba49f8909ec6e1f95d6f2c750ff3936fa52f501c420c8d5f041fed06/sibyl_dev-1.5.3.tar.gz"
+  sha256 "7064afbbeeb64127b14667c3e44c976053cbb7cf3961d5e9674d15277fb2461c"
   license "Apache-2.0"
-  version "1.5.2"
+  version "1.5.3"
 
   # The CLI's third-party dependencies, pinned with hashes from the release's
   # uv.lock. They install as wheels, so no compiler or Rust toolchain is needed.
@@ -426,8 +426,8 @@ class Sibyl < Formula
   depends_on "python@3.13"
 
   resource "sibyl-core" do
-    url "https://files.pythonhosted.org/packages/52/69/f54d6251c1b5d8b22db618482d4f4587602e89ad8548e114df4e98acdfd7/sibyl_core-1.5.2.tar.gz"
-    sha256 "3ae6dd5b92124627d591a309951637748304ad890ea1b45bf53b1013c4e5b2c3"
+    url "https://files.pythonhosted.org/packages/52/05/aae55918e6503dcf8834bec5c7cd7e55bdf6610ab896948df8dd56c85484/sibyl_core-1.5.3.tar.gz"
+    sha256 "51c24f846a97aadc36f5cc3c45f17d89b307852fa02d3ffd3d6422858ef34aca"
   end
 
   def install
