@@ -4,8 +4,8 @@
 # Updated by CI from signed and notarized release artifacts.
 
 cask "hypercolor-app" do
-  version "0.10.0"
-  sha256 "1e10184d10fb7e529935d52a80231ce54b6cc4ae8712b47e2187cacf4ee66a38"
+  version "0.11.0"
+  sha256 "2b1a6a38d1bc4147f2ad9f7b78dfaaed8ec4e8ff91379bcc3c498a5c27d4084a"
 
   url "https://github.com/hyperb1iss/hypercolor/releases/download/v#{version}/Hypercolor-#{version}-arm64.dmg",
       verified: "github.com/hyperb1iss/hypercolor/"
