@@ -2,23 +2,23 @@ class Unifly < Formula
   desc "CLI + TUI for managing UniFi network controllers"
   homepage "https://github.com/hyperb1iss/unifly"
   license "Apache-2.0"
-  version "0.15.0"
+  version "0.16.0"
 
   on_macos do
     on_arm do
       url "https://github.com/hyperb1iss/unifly/releases/download/v#{version}/unifly-macos-arm64"
-      sha256 "cd6c7500406b6167c65cda9dacc4678c17cdad53f5cd764ce1867e612bfdc71b"
+      sha256 "0ab8960e4cda4d3bd5bf3ef2805e24a4069fed1fc3c63cc6acb91d79acba08dd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/hyperb1iss/unifly/releases/download/v#{version}/unifly-linux-arm64"
-      sha256 "5ba533deb1e3f9e660dbe0543fc8d4d1f4fbaf5a193284b79e6228a7cb03c731"
+      sha256 "1c9665ec81263046012fca01ee855026ce1a1a895e0fa69fd2aba9586cf9d7c9"
     end
     on_intel do
       url "https://github.com/hyperb1iss/unifly/releases/download/v#{version}/unifly-linux-amd64"
-      sha256 "499c37fec104f906433859bddeb86c1674f89a054a00ca28c5de4371f28f5e54"
+      sha256 "24e15552d707138fdeca64a5bc16dc8ba27dc0343878436f9cba5ef6558f7e97"
     end
   end
 
