@@ -1,0 +1,36 @@
+name: htop-silkcircuit formula
+
+on:
+  pull_request:
+    paths:
+      - "Formula/htop-silkcircuit.rb"
+      - ".github/workflows/htop-silkcircuit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+      HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK: "1"
+      HOMEBREW_NO_ASK: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Add Homebrew to the path on Linux
+        if: runner.os == 'Linux'
+        run: echo "/home/linuxbrew/.linuxbrew/bin:/home/linuxbrew/.linuxbrew/sbin" >> "$GITHUB_PATH"
+      - name: Install and test the patched release
+        run: |
+          brew tap-new silkcircuit/ci
+          cp Formula/htop-silkcircuit.rb "$(brew --repository silkcircuit/ci)/Formula/htop-silkcircuit.rb"
+          brew install --build-from-source silkcircuit/ci/htop-silkcircuit
+          brew test silkcircuit/ci/htop-silkcircuit
