@@ -32,3 +32,16 @@ brew install git-iris
 ```
 
 Learn more: [github.com/hyperb1iss/git-iris](https://github.com/hyperb1iss/git-iris)
+
+### htop-silkcircuit
+
+Upstream [htop](https://htop.dev) with one extra color scheme, SilkCircuit Neon. It installs the same `htop` binary as the Homebrew core formula, so if you have that one, unlink it first.
+
+```bash
+brew unlink htop
+brew install hyperb1iss/tap/htop-silkcircuit
+```
+
+Press F2, open Colors, and choose SilkCircuit Neon. The palette needs a 256-color terminal and falls back to plain ANSI colors on anything smaller.
+
+Learn more: [github.com/hyperb1iss/silkcircuit](https://github.com/hyperb1iss/silkcircuit)
