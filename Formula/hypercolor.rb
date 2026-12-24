@@ -40,7 +40,7 @@ class Hypercolor < Formula
 
   desc "Open-source RGB lighting orchestration engine"
   homepage "https://github.com/hyperb1iss/hypercolor"
-  version "0.12.0"
+  version "0.12.1"
   license "Apache-2.0"
 
   # macOS releases ship for Apple silicon only, so Homebrew refuses Intel
@@ -51,16 +51,16 @@ class Hypercolor < Formula
     depends_on MacosVersionRequirement
 
     url "https://github.com/hyperb1iss/hypercolor/releases/download/v#{version}/hypercolor-#{version}-macos-arm64.tar.gz"
-    sha256 "2140e42ff7423ae16d934aa58dbcdf3a92b434f1d4b60f47b3e17157e4684ca9"
+    sha256 "bc86237dc856b53b158ae7499c2a0aca18a07a933ec09783c3306ab5c64ff755"
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/hyperb1iss/hypercolor/releases/download/v#{version}/hypercolor-#{version}-linux-amd64.tar.gz"
-      sha256 "73467e499150f321e44423620ed456d3840b45d401c86ea6c380a971e1b8a1b7"
+      sha256 "c98fa2cd3f375720886ee421dd47ad23fa9b2da64e3f6520b5995cf9a85a3449"
     elsif Hardware::CPU.arm?
       url "https://github.com/hyperb1iss/hypercolor/releases/download/v#{version}/hypercolor-#{version}-linux-arm64.tar.gz"
-      sha256 "a94804b9344db5a6299c25dfbf5a0e34c3509756cd16235f993ddd712c6a290b"
+      sha256 "7212aa659276c73096514629fcf44e8a45489e6264c91057f1c772e6feabee75"
     end
   end
 
