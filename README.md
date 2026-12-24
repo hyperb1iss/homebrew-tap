@@ -45,3 +45,14 @@ brew install hyperb1iss/tap/htop-silkcircuit
 Press F2, open Colors, and choose SilkCircuit Neon. The palette needs a 256-color terminal and falls back to plain ANSI colors on anything smaller.
 
 Learn more: [github.com/hyperb1iss/silkcircuit](https://github.com/hyperb1iss/silkcircuit)
+
+### silkprint
+
+Terminal reader for Markdown, PDFs, books, and more, in 40 themes. It also makes typeset PDFs of them.
+
+```bash
+brew install hyperb1iss/tap/silkprint
+sp README.md
+```
+
+Learn more: [github.com/hyperb1iss/silkprint](https://github.com/hyperb1iss/silkprint)
