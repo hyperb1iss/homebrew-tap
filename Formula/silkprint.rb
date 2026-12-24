@@ -1,28 +1,28 @@
 class Silkprint < Formula
   desc "Terminal reader for Markdown, PDFs, and books that also makes typeset PDFs"
   homepage "https://github.com/hyperb1iss/silkprint"
-  version "0.1.0"
+  version "0.1.1"
   license all_of: ["Apache-2.0", "OFL-1.1"]
 
   on_macos do
     on_arm do
-      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.0/silkprint-macos-arm64.tar.gz"
-      sha256 "9d8a2b8d12dd6f4a7d04918ab0e6613043214301f5901191650e59a6a1c939a1"
+      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.1/silkprint-macos-arm64.tar.gz"
+      sha256 "19f3b3b293a2b2f5ddfc1abe24e348d9204018f65eb72a23178bee631f5876f6"
     end
     on_intel do
-      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.0/silkprint-macos-amd64.tar.gz"
-      sha256 "187b98329ccb343c8637bd7267288c77a6684196f04c946b0d9ab8622e3c3148"
+      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.1/silkprint-macos-amd64.tar.gz"
+      sha256 "6b9b862b5eb84f90f2192e359668fa58c6385436b3c33dd82c1ca2032cd22642"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.0/silkprint-linux-arm64.tar.gz"
-      sha256 "3d0566a4af4c23efa80fe6c1ff58e867c69cf4b64c7f0beb310df3dedcd6b6d5"
+      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.1/silkprint-linux-arm64.tar.gz"
+      sha256 "d07478be0e39b7535c3a94b4d330bf610349f0b133bdc7e40263a190e18801c6"
     end
     on_intel do
-      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.0/silkprint-linux-amd64.tar.gz"
-      sha256 "2c7730bdb69c773499376396c3db82708274d43fd74ac887431edae942989b5e"
+      url "https://github.com/hyperb1iss/silkprint/releases/download/v0.1.1/silkprint-linux-amd64.tar.gz"
+      sha256 "0ee16e1da9e20b25e1aa5ca495838f53fdc35049917558ee8f712ee3be676d99"
     end
   end
 
