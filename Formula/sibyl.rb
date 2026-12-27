@@ -6,10 +6,10 @@ class Sibyl < Formula
 
   desc "Cross-agent memory, tasks and messages for a whole team"
   homepage "https://github.com/hyperb1iss/sibyl"
-  url "https://files.pythonhosted.org/packages/02/91/77768070ca1c45ca7df10e5e89943c778a1f59d340ab9159ea77b62110ca/sibyl_dev-1.7.2.tar.gz"
-  sha256 "1fff138eb8085722701af226f60f7a3b34a92f3e1d825e4643a4692401dd111f"
+  url "https://files.pythonhosted.org/packages/02/dc/9810a9345e549e9bdc9768630570abed94b8460661734163790be79d7754/sibyl_dev-1.8.0.tar.gz"
+  sha256 "f2c288e755d56b9e8af480096b6fe3dba881053f8aaeae54f919e0f8684bf657"
   license "Apache-2.0"
-  version "1.7.2"
+  version "1.8.0"
 
   # The CLI's third-party dependencies, pinned with hashes from the release's
   # uv.lock. They install as wheels, so no compiler or Rust toolchain is needed.
@@ -327,9 +327,9 @@ class Sibyl < Formula
     tomli-w==1.2.0 \
         --hash=sha256:188306098d013b691fcadc011abd66727d3c414c571bb01b1a174ba8c983cf90 \
         --hash=sha256:2dd14fac5a47c27be9cd4c976af5a12d87fb1f0b4512f81d69cce3b35ae25021
-    typer==0.27.3 \
-        --hash=sha256:d0396f770a560ab1b0a8504e13b5f254b728cedb05c61cf0359e944e50ce8901 \
-        --hash=sha256:e50022f28b82a86313e54501317a1db64bf8f8d036ff8cfe5ca7e47675454aff
+    typer==0.29.5 \
+        --hash=sha256:10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68 \
+        --hash=sha256:4faa8363dddaf3637e17aa3c172ae6d8e036da07cf8956d405e9acaff78d737b
     typing-extensions==4.16.0 \
         --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
         --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
@@ -444,8 +444,8 @@ class Sibyl < Formula
   depends_on "python@3.13"
 
   resource "sibyl-core" do
-    url "https://files.pythonhosted.org/packages/9f/a6/7b3d893c0e3387e869f80ae8c4810a9fa0b8417c48460db4e54619582a1d/sibyl_core-1.7.2.tar.gz"
-    sha256 "0ebc0c5871ead6626971b55ba77101727767d8c3367cb3b27913709562c2cab0"
+    url "https://files.pythonhosted.org/packages/f0/1d/8e7cc554a25aa173c538624fa255509a037ed6082e6abdfad118a0fd29d4/sibyl_core-1.8.0.tar.gz"
+    sha256 "0681d36eb958acbb886da5d745e0774f5e051569932eb99a8e4a0e555f8e5c14"
   end
 
   def install
