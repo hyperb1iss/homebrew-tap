@@ -6,10 +6,10 @@ class Sibyl < Formula
 
   desc "Cross-agent memory, tasks and messages for a whole team"
   homepage "https://github.com/hyperb1iss/sibyl"
-  url "https://files.pythonhosted.org/packages/76/69/74623eb993cbe05687de83db591e94c44db72d3e509556ca051edb18a0c7/sibyl_dev-1.9.0.tar.gz"
-  sha256 "875ce89971527ddaf56a36c058639e4567f9001b191ec030f59ee808f4a52f33"
+  url "https://files.pythonhosted.org/packages/ed/06/7ec6d98af6eacea94693fc26d2831d5d4d0c44ab78e1b49a4667e26db586/sibyl_dev-1.9.1.tar.gz"
+  sha256 "12e809667fbc259cf0abf7125bda0246fe1af58931de5612560352d506785305"
   license "Apache-2.0"
-  version "1.9.0"
+  version "1.9.1"
 
   # The CLI's third-party dependencies, pinned with hashes from the release's
   # uv.lock. They install as wheels, so no compiler or Rust toolchain is needed.
@@ -444,8 +444,8 @@ class Sibyl < Formula
   depends_on "python@3.13"
 
   resource "sibyl-core" do
-    url "https://files.pythonhosted.org/packages/4e/ed/9aa6576b6c63ee4b3b0023441a61e27203da8fafc9f72f78eca8aaaf8f3c/sibyl_core-1.9.0.tar.gz"
-    sha256 "c2a80698e2397ef0bf40b2d2f96a84963990a78783823b5604734aa1f3fa9cf7"
+    url "https://files.pythonhosted.org/packages/97/8f/71b93f75b5000086142d7b1fad6770a480c2da4ff04687d5894182205b52/sibyl_core-1.9.1.tar.gz"
+    sha256 "3ff5a2cb3051b8a8a087832e8fdc6865647109874041d21d088b260a72ae736d"
   end
 
   def install
