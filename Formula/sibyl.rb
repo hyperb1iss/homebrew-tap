@@ -6,10 +6,10 @@ class Sibyl < Formula
 
   desc "Cross-agent memory, tasks and messages for a whole team"
   homepage "https://github.com/hyperb1iss/sibyl"
-  url "https://files.pythonhosted.org/packages/ed/06/7ec6d98af6eacea94693fc26d2831d5d4d0c44ab78e1b49a4667e26db586/sibyl_dev-1.9.1.tar.gz"
-  sha256 "12e809667fbc259cf0abf7125bda0246fe1af58931de5612560352d506785305"
+  url "https://files.pythonhosted.org/packages/92/89/ced8c4cb218f05e76447ac9e667886fa3ca11964531e7e9173c98b056ea5/sibyl_dev-1.10.0.tar.gz"
+  sha256 "601217327ca33348b53206522156c744e93747f18b19fc5c8ad066bd91ef3799"
   license "Apache-2.0"
-  version "1.9.1"
+  version "1.10.0"
 
   # The CLI's third-party dependencies, pinned with hashes from the release's
   # uv.lock. They install as wheels, so no compiler or Rust toolchain is needed.
@@ -20,9 +20,9 @@ class Sibyl < Formula
     annotated-types==0.8.0 \
         --hash=sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7 \
         --hash=sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0
-    anyio==4.15.1 \
-        --hash=sha256:6152fdbbf9a77fdec97731721bebf7c4c44f7c29b424b0065826173efc7ed101 \
-        --hash=sha256:9f28306018cbd6d329e64a36d58256edff76dd996fe423bc957326e578b82a94
+    anyio==4.16.0 \
+        --hash=sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb \
+        --hash=sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026
     certifi==2026.10.19 \
         --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
         --hash=sha256:42d35340cc5b9ba78e818ddbff0c5b1c2b779de448a340fd1b989f5fa8670e1b
@@ -153,9 +153,9 @@ class Sibyl < Formula
     httpcore==1.0.9 \
         --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55 \
         --hash=sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8
-    httpx==0.28.1 \
-        --hash=sha256:75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc \
-        --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad
+    httpx==0.29.0 \
+        --hash=sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1 \
+        --hash=sha256:700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593
     idna==3.19 \
         --hash=sha256:5e0811a4383b21dc5838069f801c4fb62113b7447663d2530d2bd6e77b49bf15 \
         --hash=sha256:815e7be7a7806d54abb586dc943addc79e8b2ee16915059658cbeff4b1b43bf4
@@ -444,8 +444,8 @@ class Sibyl < Formula
   depends_on "python@3.13"
 
   resource "sibyl-core" do
-    url "https://files.pythonhosted.org/packages/97/8f/71b93f75b5000086142d7b1fad6770a480c2da4ff04687d5894182205b52/sibyl_core-1.9.1.tar.gz"
-    sha256 "3ff5a2cb3051b8a8a087832e8fdc6865647109874041d21d088b260a72ae736d"
+    url "https://files.pythonhosted.org/packages/6e/86/ae02bbfb0c7697af2f197d4af8909dd21ab26f8a73545a30ecc7b20d7555/sibyl_core-1.10.0.tar.gz"
+    sha256 "3182dcda495cc9bb61076574c2a060fcda2c9f75e65a4e54fd91f3751993ed23"
   end
 
   def install
